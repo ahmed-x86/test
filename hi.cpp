@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() { // Entry point of every C++ program
-    cout << "hi" << endl;
+    cout << "h" << endl;
     return 0;
 }
